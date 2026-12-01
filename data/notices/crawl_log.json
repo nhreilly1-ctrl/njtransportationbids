@@ -3,13 +3,6 @@
     "source_id": "state-njdot-construction",
     "history": [
       {
-        "at": "2026-11-04T17:38:43.787964+00:00",
-        "count": 10,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
-      {
         "at": "2026-11-05T17:45:02.075896+00:00",
         "count": 8,
         "error": null,
@@ -211,26 +204,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:28:46.508902+00:00",
+        "count": 5,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T22:59:43.291491+00:00",
+    "last_crawl": "2026-12-01T04:28:46.508902+00:00",
     "last_count": 5,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T22:59:43.291491+00:00",
+    "last_successful_crawl": "2026-12-01T04:28:46.508902+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "state-njdot-profserv",
     "history": [
-      {
-        "at": "2026-11-04T17:38:46.076579+00:00",
-        "count": 22,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:45:08.071774+00:00",
         "count": 22,
@@ -433,26 +426,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:28:49.000434+00:00",
+        "count": 22,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T22:59:45.851250+00:00",
+    "last_crawl": "2026-12-01T04:28:49.000434+00:00",
     "last_count": 22,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T22:59:45.851250+00:00",
+    "last_successful_crawl": "2026-12-01T04:28:49.000434+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "state-njdot-notices",
     "history": [
-      {
-        "at": "2026-11-04T17:38:54.044505+00:00",
-        "count": 1,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:45:20.256380+00:00",
         "count": 1,
@@ -655,26 +648,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:28:55.232234+00:00",
+        "count": 1,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T22:59:52.589947+00:00",
+    "last_crawl": "2026-12-01T04:28:55.232234+00:00",
     "last_count": 1,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T22:59:52.589947+00:00",
+    "last_successful_crawl": "2026-12-01T04:28:55.232234+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "state-njta",
     "history": [
-      {
-        "at": "2026-11-04T17:39:00.548744+00:00",
-        "count": 13,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:45:26.319728+00:00",
         "count": 14,
@@ -877,26 +870,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:29:02.394790+00:00",
+        "count": 20,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:00:03.253510+00:00",
+    "last_crawl": "2026-12-01T04:29:02.394790+00:00",
     "last_count": 20,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:00:03.253510+00:00",
+    "last_successful_crawl": "2026-12-01T04:29:02.394790+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "state-njtransit",
     "history": [
-      {
-        "at": "2026-11-04T17:39:06.655790+00:00",
-        "count": 41,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:45:32.257382+00:00",
         "count": 41,
@@ -1099,26 +1092,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:29:07.437133+00:00",
+        "count": 41,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:00:08.991299+00:00",
+    "last_crawl": "2026-12-01T04:29:07.437133+00:00",
     "last_count": 41,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:00:08.991299+00:00",
+    "last_successful_crawl": "2026-12-01T04:29:07.437133+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "state-drjtbc-construction",
     "history": [
-      {
-        "at": "2026-11-04T17:39:09.991109+00:00",
-        "count": 1,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:45:35.266714+00:00",
         "count": 1,
@@ -1321,26 +1314,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:29:10.438723+00:00",
+        "count": 1,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:00:11.752405+00:00",
+    "last_crawl": "2026-12-01T04:29:10.438723+00:00",
     "last_count": 1,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:00:11.752405+00:00",
+    "last_successful_crawl": "2026-12-01T04:29:10.438723+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "state-drjtbc-profserv",
     "history": [
-      {
-        "at": "2026-11-04T17:39:16.333356+00:00",
-        "count": 5,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:45:43.165328+00:00",
         "count": 5,
@@ -1543,26 +1536,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:29:17.531883+00:00",
+        "count": 8,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:00:19.551786+00:00",
+    "last_crawl": "2026-12-01T04:29:17.531883+00:00",
     "last_count": 8,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:00:19.551786+00:00",
+    "last_successful_crawl": "2026-12-01T04:29:17.531883+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "state-dos-legal",
     "history": [
-      {
-        "at": "2026-11-04T17:39:26.635963+00:00",
-        "count": 0,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:45:55.474666+00:00",
         "count": 0,
@@ -1765,26 +1758,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:29:27.217787+00:00",
+        "count": 0,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:00:29.066484+00:00",
+    "last_crawl": "2026-12-01T04:29:27.217787+00:00",
     "last_count": 0,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:00:29.066484+00:00",
+    "last_successful_crawl": "2026-12-01T04:29:27.217787+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "state-sjta",
     "history": [
-      {
-        "at": "2026-11-04T17:39:30.557461+00:00",
-        "count": 0,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:45:58.334025+00:00",
         "count": 0,
@@ -1987,13 +1980,20 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:29:30.117692+00:00",
+        "count": 0,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:00:36.820576+00:00",
+    "last_crawl": "2026-12-01T04:29:30.117692+00:00",
     "last_count": 0,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:00:36.820576+00:00",
+    "last_successful_crawl": "2026-12-01T04:29:30.117692+00:00",
     "last_state": "ok",
     "last_message": null
   },
@@ -2127,26 +2127,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:29:31.730478+00:00",
+        "count": 0,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-24T01:30:53.674540+00:00",
+    "last_crawl": "2026-12-01T04:29:31.730478+00:00",
     "last_count": 0,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-24T01:30:53.674540+00:00",
+    "last_successful_crawl": "2026-12-01T04:29:31.730478+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "county-essex",
     "history": [
-      {
-        "at": "2026-11-04T17:39:33.735963+00:00",
-        "count": 0,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:46:00.561297+00:00",
         "count": 0,
@@ -2349,26 +2349,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:29:33.604995+00:00",
+        "count": 0,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:00:38.589292+00:00",
+    "last_crawl": "2026-12-01T04:29:33.604995+00:00",
     "last_count": 0,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:00:38.589292+00:00",
+    "last_successful_crawl": "2026-12-01T04:29:33.604995+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "county-camden",
     "history": [
-      {
-        "at": "2026-11-04T17:39:35.857757+00:00",
-        "count": 1,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:46:03.085853+00:00",
         "count": 2,
@@ -2571,26 +2571,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:29:35.571860+00:00",
+        "count": 2,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:00:40.510692+00:00",
+    "last_crawl": "2026-12-01T04:29:35.571860+00:00",
     "last_count": 2,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:00:40.510692+00:00",
+    "last_successful_crawl": "2026-12-01T04:29:35.571860+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "county-monmouth",
     "history": [
-      {
-        "at": "2026-11-04T17:39:38.426744+00:00",
-        "count": 3,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:46:06.249850+00:00",
         "count": 4,
@@ -2793,9 +2793,16 @@
         "error": "Monmouth listing schema changed: https://pol.co.monmouth.nj.us/UpcomingRFP",
         "state": "error",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:29:35.997002+00:00",
+        "count": 0,
+        "error": "Monmouth listing schema changed: https://pol.co.monmouth.nj.us/UpcomingRFP",
+        "state": "error",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:00:40.971340+00:00",
+    "last_crawl": "2026-12-01T04:29:35.997002+00:00",
     "last_count": 0,
     "last_error": "Monmouth listing schema changed: https://pol.co.monmouth.nj.us/UpcomingRFP",
     "health": "error",
@@ -2806,13 +2813,6 @@
   {
     "source_id": "county-bergen",
     "history": [
-      {
-        "at": "2026-11-04T17:39:40.891474+00:00",
-        "count": 1,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:46:08.599578+00:00",
         "count": 3,
@@ -3015,26 +3015,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:29:38.189404+00:00",
+        "count": 3,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:00:43.177371+00:00",
+    "last_crawl": "2026-12-01T04:29:38.189404+00:00",
     "last_count": 3,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:00:43.177371+00:00",
+    "last_successful_crawl": "2026-12-01T04:29:38.189404+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "county-hudson",
     "history": [
-      {
-        "at": "2026-11-04T17:39:47.169451+00:00",
-        "count": 2,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:46:38.832173+00:00",
         "count": 0,
@@ -3237,26 +3237,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:30:08.278711+00:00",
+        "count": 0,
+        "error": "Hudson County opportunity page could not be fetched",
+        "state": "error",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:00:50.068660+00:00",
+    "last_crawl": "2026-12-01T04:30:08.278711+00:00",
     "last_count": 0,
-    "last_error": null,
-    "health": "ok",
+    "last_error": "Hudson County opportunity page could not be fetched",
+    "health": "error",
     "last_successful_crawl": "2026-11-30T23:00:50.068660+00:00",
-    "last_state": "ok",
+    "last_state": "error",
     "last_message": null
   },
   {
     "source_id": "county-gloucester",
     "history": [
-      {
-        "at": "2026-11-04T17:39:49.671028+00:00",
-        "count": 1,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:46:39.154459+00:00",
         "count": 0,
@@ -3459,26 +3459,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:30:10.247880+00:00",
+        "count": 3,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:00:52.209735+00:00",
+    "last_crawl": "2026-12-01T04:30:10.247880+00:00",
     "last_count": 3,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:00:52.209735+00:00",
+    "last_successful_crawl": "2026-12-01T04:30:10.247880+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "county-burlington",
     "history": [
-      {
-        "at": "2026-11-04T17:39:51.508553+00:00",
-        "count": 1,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:46:40.925742+00:00",
         "count": 0,
@@ -3681,26 +3681,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:30:11.952593+00:00",
+        "count": 0,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:00:53.880192+00:00",
+    "last_crawl": "2026-12-01T04:30:11.952593+00:00",
     "last_count": 0,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:00:53.880192+00:00",
+    "last_successful_crawl": "2026-12-01T04:30:11.952593+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "county-middlesex",
     "history": [
-      {
-        "at": "2026-11-04T17:39:53.350055+00:00",
-        "count": 1,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:46:42.746195+00:00",
         "count": 1,
@@ -3903,26 +3903,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:30:13.645695+00:00",
+        "count": 1,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:00:55.763442+00:00",
+    "last_crawl": "2026-12-01T04:30:13.645695+00:00",
     "last_count": 1,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:00:55.763442+00:00",
+    "last_successful_crawl": "2026-12-01T04:30:13.645695+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "county-union",
     "history": [
-      {
-        "at": "2026-11-04T17:39:55.748790+00:00",
-        "count": 0,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:46:45.133131+00:00",
         "count": 0,
@@ -4125,26 +4125,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:30:20.817930+00:00",
+        "count": 0,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:00:57.687143+00:00",
+    "last_crawl": "2026-12-01T04:30:20.817930+00:00",
     "last_count": 0,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:00:57.687143+00:00",
+    "last_successful_crawl": "2026-12-01T04:30:20.817930+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "county-morris",
     "history": [
-      {
-        "at": "2026-11-04T17:39:58.036635+00:00",
-        "count": 0,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:46:47.580177+00:00",
         "count": 0,
@@ -4347,26 +4347,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:30:23.149458+00:00",
+        "count": 1,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:01:00.445042+00:00",
+    "last_crawl": "2026-12-01T04:30:23.149458+00:00",
     "last_count": 1,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:01:00.445042+00:00",
+    "last_successful_crawl": "2026-12-01T04:30:23.149458+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "county-ocean",
     "history": [
-      {
-        "at": "2026-11-04T17:39:59.809798+00:00",
-        "count": 3,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:46:49.369674+00:00",
         "count": 2,
@@ -4569,26 +4569,26 @@
         "error": "Ocean County Purchasing OpenGov listing could not be fetched",
         "state": "error",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:30:25.081156+00:00",
+        "count": 1,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:01:30.484000+00:00",
-    "last_count": 0,
-    "last_error": "Ocean County Purchasing OpenGov listing could not be fetched",
-    "health": "error",
-    "last_successful_crawl": "2026-11-29T18:24:31.460783+00:00",
-    "last_state": "error",
+    "last_crawl": "2026-12-01T04:30:25.081156+00:00",
+    "last_count": 1,
+    "last_error": null,
+    "health": "ok",
+    "last_successful_crawl": "2026-12-01T04:30:25.081156+00:00",
+    "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "county-mercer",
     "history": [
-      {
-        "at": "2026-11-04T17:40:02.357427+00:00",
-        "count": 1,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:46:51.836922+00:00",
         "count": 1,
@@ -4791,26 +4791,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:30:27.536029+00:00",
+        "count": 2,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:01:33.034110+00:00",
+    "last_crawl": "2026-12-01T04:30:27.536029+00:00",
     "last_count": 2,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:01:33.034110+00:00",
+    "last_successful_crawl": "2026-12-01T04:30:27.536029+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "municipal-newark",
     "history": [
-      {
-        "at": "2026-11-04T17:40:23.802200+00:00",
-        "count": 0,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:47:10.402520+00:00",
         "count": 0,
@@ -5013,26 +5013,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:30:48.986528+00:00",
+        "count": 0,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:01:49.735523+00:00",
+    "last_crawl": "2026-12-01T04:30:48.986528+00:00",
     "last_count": 0,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:01:49.735523+00:00",
+    "last_successful_crawl": "2026-12-01T04:30:48.986528+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "municipal-jersey-city",
     "history": [
-      {
-        "at": "2026-11-04T17:40:28.588997+00:00",
-        "count": 1,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:47:14.634356+00:00",
         "count": 0,
@@ -5235,26 +5235,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:30:54.227127+00:00",
+        "count": 0,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:01:54.399817+00:00",
+    "last_crawl": "2026-12-01T04:30:54.227127+00:00",
     "last_count": 0,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:01:54.399817+00:00",
+    "last_successful_crawl": "2026-12-01T04:30:54.227127+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "municipal-paterson",
     "history": [
-      {
-        "at": "2026-11-04T17:40:30.561778+00:00",
-        "count": 0,
-        "error": "zero_records",
-        "state": "error",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:47:16.819708+00:00",
         "count": 0,
@@ -5457,9 +5457,16 @@
         "error": "zero_records",
         "state": "error",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:30:56.124372+00:00",
+        "count": 0,
+        "error": "zero_records",
+        "state": "error",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:01:56.383811+00:00",
+    "last_crawl": "2026-12-01T04:30:56.124372+00:00",
     "last_count": 0,
     "last_error": "zero_records",
     "health": "error",
@@ -5470,13 +5477,6 @@
   {
     "source_id": "state-njdot-profserv-upcoming",
     "history": [
-      {
-        "at": "2026-11-04T17:38:51.668078+00:00",
-        "count": 76,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:45:16.299487+00:00",
         "count": 76,
@@ -5679,26 +5679,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:28:53.144543+00:00",
+        "count": 76,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T22:59:50.298951+00:00",
+    "last_crawl": "2026-12-01T04:28:53.144543+00:00",
     "last_count": 76,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T22:59:50.298951+00:00",
+    "last_successful_crawl": "2026-12-01T04:28:53.144543+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "state-njdot-design-build",
     "history": [
-      {
-        "at": "2026-11-04T17:38:47.990796+00:00",
-        "count": 2,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:45:09.976790+00:00",
         "count": 2,
@@ -5901,26 +5901,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:28:50.614063+00:00",
+        "count": 2,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T22:59:47.492885+00:00",
+    "last_crawl": "2026-12-01T04:28:50.614063+00:00",
     "last_count": 2,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T22:59:47.492885+00:00",
+    "last_successful_crawl": "2026-12-01T04:28:50.614063+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "state-panynj-construction",
     "history": [
-      {
-        "at": "2026-11-04T17:39:18.826892+00:00",
-        "count": 3,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:45:46.225038+00:00",
         "count": 3,
@@ -6123,26 +6123,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:29:19.820682+00:00",
+        "count": 5,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:00:21.935097+00:00",
+    "last_crawl": "2026-12-01T04:29:19.820682+00:00",
     "last_count": 5,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:00:21.935097+00:00",
+    "last_successful_crawl": "2026-12-01T04:29:19.820682+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "state-panynj-profserv",
     "history": [
-      {
-        "at": "2026-11-04T17:39:21.073471+00:00",
-        "count": 2,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:45:49.509797+00:00",
         "count": 3,
@@ -6345,26 +6345,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:29:21.792509+00:00",
+        "count": 2,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:00:23.965171+00:00",
+    "last_crawl": "2026-12-01T04:29:21.792509+00:00",
     "last_count": 2,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:00:23.965171+00:00",
+    "last_successful_crawl": "2026-12-01T04:29:21.792509+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "state-drpa-patco",
     "history": [
-      {
-        "at": "2026-11-04T17:39:23.069335+00:00",
-        "count": 1,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:45:51.943463+00:00",
         "count": 1,
@@ -6567,26 +6567,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:29:23.874075+00:00",
+        "count": 2,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:00:25.781028+00:00",
+    "last_crawl": "2026-12-01T04:29:23.874075+00:00",
     "last_count": 2,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:00:25.781028+00:00",
+    "last_successful_crawl": "2026-12-01T04:29:23.874075+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "state-njtpa",
     "history": [
-      {
-        "at": "2026-11-04T17:39:24.725430+00:00",
-        "count": 1,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:45:53.568766+00:00",
         "count": 1,
@@ -6789,26 +6789,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:29:25.476317+00:00",
+        "count": 0,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:00:27.390569+00:00",
+    "last_crawl": "2026-12-01T04:29:25.476317+00:00",
     "last_count": 0,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:00:27.390569+00:00",
+    "last_successful_crawl": "2026-12-01T04:29:25.476317+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "county-passaic",
     "history": [
-      {
-        "at": "2026-11-04T17:40:08.247125+00:00",
-        "count": 0,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:46:54.173013+00:00",
         "count": 0,
@@ -7011,26 +7011,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:30:29.337339+00:00",
+        "count": 1,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:01:34.879831+00:00",
+    "last_crawl": "2026-12-01T04:30:29.337339+00:00",
     "last_count": 1,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:01:34.879831+00:00",
+    "last_successful_crawl": "2026-12-01T04:30:29.337339+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "county-somerset",
     "history": [
-      {
-        "at": "2026-11-04T17:40:11.177833+00:00",
-        "count": 3,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:46:57.164670+00:00",
         "count": 3,
@@ -7233,26 +7233,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:30:31.245496+00:00",
+        "count": 2,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:01:38.033512+00:00",
+    "last_crawl": "2026-12-01T04:30:31.245496+00:00",
     "last_count": 2,
     "last_error": null,
     "health": "ok",
     "last_state": "ok",
     "last_message": null,
-    "last_successful_crawl": "2026-11-30T23:01:38.033512+00:00"
+    "last_successful_crawl": "2026-12-01T04:30:31.245496+00:00"
   },
   {
     "source_id": "county-atlantic",
     "history": [
-      {
-        "at": "2026-11-04T17:40:15.359570+00:00",
-        "count": 3,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:47:00.846767+00:00",
         "count": 2,
@@ -7455,13 +7455,20 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:30:33.572399+00:00",
+        "count": 0,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:01:41.456942+00:00",
+    "last_crawl": "2026-12-01T04:30:33.572399+00:00",
     "last_count": 0,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:01:41.456942+00:00",
+    "last_successful_crawl": "2026-12-01T04:30:33.572399+00:00",
     "last_state": "ok",
     "last_message": null
   },
@@ -7575,26 +7582,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:30:35.830878+00:00",
+        "count": 3,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-24T01:31:32.119431+00:00",
+    "last_crawl": "2026-12-01T04:30:35.830878+00:00",
     "last_count": 3,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-24T01:31:32.119431+00:00",
+    "last_successful_crawl": "2026-12-01T04:30:35.830878+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "county-cumberland",
     "history": [
-      {
-        "at": "2026-11-04T17:40:17.688895+00:00",
-        "count": 1,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:47:04.077131+00:00",
         "count": 1,
@@ -7797,9 +7804,16 @@
         "error": "zero_records",
         "state": "error",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:30:37.584756+00:00",
+        "count": 0,
+        "error": "zero_records",
+        "state": "error",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:01:43.109823+00:00",
+    "last_crawl": "2026-12-01T04:30:37.584756+00:00",
     "last_count": 0,
     "last_error": "zero_records",
     "health": "error",
@@ -7917,26 +7931,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:30:39.569733+00:00",
+        "count": 0,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-24T01:31:35.796124+00:00",
+    "last_crawl": "2026-12-01T04:30:39.569733+00:00",
     "last_count": 0,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-24T01:31:35.796124+00:00",
+    "last_successful_crawl": "2026-12-01T04:30:39.569733+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "county-warren",
     "history": [
-      {
-        "at": "2026-11-04T17:40:19.903888+00:00",
-        "count": 3,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:47:06.212542+00:00",
         "count": 3,
@@ -8139,15 +8153,22 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:30:42.336353+00:00",
+        "count": 0,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:01:46.346529+00:00",
+    "last_crawl": "2026-12-01T04:30:42.336353+00:00",
     "last_count": 0,
     "last_error": null,
     "health": "ok",
     "last_state": "ok",
     "last_message": null,
-    "last_successful_crawl": "2026-11-30T23:01:46.346529+00:00"
+    "last_successful_crawl": "2026-12-01T04:30:42.336353+00:00"
   },
   {
     "source_id": "county-sussex",
@@ -8259,26 +8280,26 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:30:44.536240+00:00",
+        "count": 0,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-24T01:31:41.232850+00:00",
+    "last_crawl": "2026-12-01T04:30:44.536240+00:00",
     "last_count": 0,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-24T01:31:41.232850+00:00",
+    "last_successful_crawl": "2026-12-01T04:30:44.536240+00:00",
     "last_state": "ok",
     "last_message": null
   },
   {
     "source_id": "county-salem",
     "history": [
-      {
-        "at": "2026-11-04T17:40:22.075469+00:00",
-        "count": 3,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:47:08.397572+00:00",
         "count": 3,
@@ -8481,13 +8502,20 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:30:46.379211+00:00",
+        "count": 3,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:01:48.038535+00:00",
+    "last_crawl": "2026-12-01T04:30:46.379211+00:00",
     "last_count": 3,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:01:48.038535+00:00",
+    "last_successful_crawl": "2026-12-01T04:30:46.379211+00:00",
     "last_state": "ok",
     "last_message": null
   },
@@ -8601,13 +8629,20 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:30:58.170637+00:00",
+        "count": 0,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-24T01:31:53.724725+00:00",
+    "last_crawl": "2026-12-01T04:30:58.170637+00:00",
     "last_count": 0,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-24T01:31:53.724725+00:00",
+    "last_successful_crawl": "2026-12-01T04:30:58.170637+00:00",
     "last_state": "ok",
     "last_message": null
   },
@@ -8721,13 +8756,20 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:31:00.423382+00:00",
+        "count": 0,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-24T01:31:55.773223+00:00",
-    "last_count": 2,
+    "last_crawl": "2026-12-01T04:31:00.423382+00:00",
+    "last_count": 0,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-24T01:31:55.773223+00:00",
+    "last_successful_crawl": "2026-12-01T04:31:00.423382+00:00",
     "last_state": "ok",
     "last_message": null
   },
@@ -8841,13 +8883,20 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:31:03.272974+00:00",
+        "count": 1,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-24T01:31:59.628264+00:00",
+    "last_crawl": "2026-12-01T04:31:03.272974+00:00",
     "last_count": 1,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-24T01:31:59.628264+00:00",
+    "last_successful_crawl": "2026-12-01T04:31:03.272974+00:00",
     "last_state": "ok",
     "last_message": null
   },
@@ -8961,15 +9010,22 @@
         "error": null,
         "state": "inaccessible",
         "message": "Anonymous statewide opportunity search is registration-gated; this source is monitored as access-limited."
+      },
+      {
+        "at": "2026-12-01T04:31:03.280619+00:00",
+        "count": 0,
+        "error": null,
+        "state": "inaccessible",
+        "message": "Anonymous statewide opportunity search is registration-gated; this source is monitored as access-limited."
       }
     ],
-    "last_crawl": "2026-11-24T01:31:59.633272+00:00",
+    "last_crawl": "2026-12-01T04:31:03.280619+00:00",
     "last_count": 0,
     "last_error": null,
     "health": "ok",
     "last_state": "inaccessible",
     "last_message": "Anonymous statewide opportunity search is registration-gated; this source is monitored as access-limited.",
-    "last_successful_crawl": "2026-11-24T01:31:59.633272+00:00"
+    "last_successful_crawl": "2026-12-01T04:31:03.280619+00:00"
   },
   {
     "source_id": "platform-questcdn",
@@ -9081,26 +9137,26 @@
         "error": null,
         "state": "inaccessible",
         "message": "Project-list browse and search require a paid QuestCDN membership; this source is monitored as access-limited."
+      },
+      {
+        "at": "2026-12-01T04:31:03.287852+00:00",
+        "count": 0,
+        "error": null,
+        "state": "inaccessible",
+        "message": "Project-list browse and search require a paid QuestCDN membership; this source is monitored as access-limited."
       }
     ],
-    "last_crawl": "2026-11-24T01:31:59.638151+00:00",
+    "last_crawl": "2026-12-01T04:31:03.287852+00:00",
     "last_count": 0,
     "last_error": null,
     "health": "ok",
     "last_state": "inaccessible",
     "last_message": "Project-list browse and search require a paid QuestCDN membership; this source is monitored as access-limited.",
-    "last_successful_crawl": "2026-11-24T01:31:59.638151+00:00"
+    "last_successful_crawl": "2026-12-01T04:31:03.287852+00:00"
   },
   {
     "source_id": "municipal-newark-water",
     "history": [
-      {
-        "at": "2026-11-04T17:40:26.073861+00:00",
-        "count": 0,
-        "error": null,
-        "state": "ok",
-        "message": null
-      },
       {
         "at": "2026-11-05T17:47:12.358164+00:00",
         "count": 0,
@@ -9303,13 +9359,20 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:30:50.735380+00:00",
+        "count": 0,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-30T23:01:51.676951+00:00",
+    "last_crawl": "2026-12-01T04:30:50.735380+00:00",
     "last_count": 0,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-30T23:01:51.676951+00:00",
+    "last_successful_crawl": "2026-12-01T04:30:50.735380+00:00",
     "last_state": "ok",
     "last_message": null
   },
@@ -9418,13 +9481,20 @@
         "error": null,
         "state": "ok",
         "message": null
+      },
+      {
+        "at": "2026-12-01T04:28:42.470998+00:00",
+        "count": 0,
+        "error": null,
+        "state": "ok",
+        "message": null
       }
     ],
-    "last_crawl": "2026-11-24T01:29:53.712539+00:00",
+    "last_crawl": "2026-12-01T04:28:42.470998+00:00",
     "last_count": 0,
     "last_error": null,
     "health": "ok",
-    "last_successful_crawl": "2026-11-24T01:29:53.712539+00:00",
+    "last_successful_crawl": "2026-12-01T04:28:42.470998+00:00",
     "last_state": "ok",
     "last_message": null
   }
